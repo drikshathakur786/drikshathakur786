@@ -10,6 +10,8 @@
   <a href="mailto:driksha605@gmail.com"><img src="https://img.shields.io/badge/Email-4A2C0A?style=flat-square&logo=gmail&logoColor=F2A93B" alt="Email" /></a>
 </p>
 
+---
+
 ### ✦ About Me
 
 - 🎓 Final-year CS student @ **Chitkara University**
