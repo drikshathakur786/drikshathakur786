@@ -18,12 +18,14 @@
 
 ### ✦ About Me
 
-- **Shipping end-to-end products:** Built full-stack web apps, an iOS app live on the **App Store**, and AI-powered tools.
-- **Industry experience:** Former **iOS App Development Intern at Infosys** (Jan 2026), building role-based SwiftUI & Supabase apps.
-- **Current focus:** Learning how LLMs work under the hood and integrating **RAG**, **LangGraph**, and on-device ML into real projects.
-- **Global exposure:** Spent two weeks at **FH Aachen, Germany** (Feb 2026) studying **AI & Robotics**.
-- **Hackathon highlight:** **2nd Runner-Up** at **IEEE Hack With Her**.
-- **Looking for:** Software Engineering, iOS, and AI internship / entry-level opportunities.
+- 🎓 Final-year CS student @ **Chitkara University**
+- 📱 Shipped **HerHub**, an iOS community app with on-device ML, live on the **App Store**
+- 🏢 Ex-**iOS App Development Intern @ Infosys** (Jan 2026) — built role-based SwiftUI & Supabase features
+- 💻 Full-stack web & mobile builder using **Spring Boot**, **FastAPI**, **React**, **SwiftUI** & **PostgreSQL**
+- 🤖 Drawn to **AI & LLMs** — exploring how they work under the hood and applying **RAG**, **LangGraph**, **OpenAI**, **Groq** & **Gemini APIs** in real apps
+- 🇩🇪 **Certificate of Excellence (4.5/5)** — **CyberSol Winter School 2026** @ **MASCOR Institute, FH Aachen, Germany** (Feb 2026): *Deep Reinforcement Learning, Neural Networks, Sim-to-Real & Cognitive Robotics*
+- 🏆 **2nd Runner-Up** at **IEEE Hack With Her** hackathon
+- 🔎 Open to **Software, iOS & AI** roles
 
 ---
 
