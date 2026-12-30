@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://drikshathakur.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4A2C0A?style=flat-square&logo=googlechrome&logoColor=F2A93B" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/driksha-thakur-487120300"><img src="https://img.shields.io/badge/LinkedIn-4A2C0A?style=flat-square&logo=linkedin&logoColor=F2A93B" alt="LinkedIn" /></a>
+ <a href="https://www.linkedin.com/in/driksha-thakur-487120300"><img src="https://img.shields.io/badge/LinkedIn-4A2C0A?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI0YyQTkzQiIgZmlsbC1ydWxlPSJldmVub2RkIj48cGF0aCBkPSJNMTkgM2EyIDIgMCAwIDEgMiAydjE0YTIgMiAwIDAgMS0yIDJINWEyIDIgMCAwIDEtMi0yVjVhMiAyIDAgMCAxIDItMmgxNG0tLjUgMTUuNXYtNS4zYTMuMjYgMy4yNiAwIDAgMC0zLjI2LTMuMjZjLS44NSAwLTEuODQuNTItMi4yOCAxLjN2LTEuMTFoLTIuNzl2OC4zN2gyLjc5di00LjkzYzAtLjc3LjYyLTEuNCAxLjM5LTEuNGExLjQgMS40IDAgMCAxIDEuNCAxLjR2NC45M2gyLjc1TTYuODggOC41NmExLjY4IDEuNjggMCAwIDAgMS42OC0xLjY4YzAtLjkzLS43NS0xLjY5LTEuNjgtMS42OWExLjY5IDEuNjkgMCAwIDAtMS42OSAxLjY5YzAgLjkzLjc2IDEuNjggMS42OSAxLjY4bTEuMzkgOS45NHYtOC4zN0g1LjV2OC4zN2gyLjc3eiIvPjwvc3ZnPg==" alt="LinkedIn" /></a>
   <a href="mailto:driksha605@gmail.com"><img src="https://img.shields.io/badge/Email-4A2C0A?style=flat-square&logo=gmail&logoColor=F2A93B" alt="Email" /></a>
 </p>
 
