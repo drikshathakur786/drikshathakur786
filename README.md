@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:4A2C0A,100:F2A93B&height=220&section=header&text=Driksha%20Thakur&fontSize=58&fontColor=F5E6C8&fontAlignY=38&desc=iOS%20Engineering%20%C2%B7%20Applied%20GenAI%20%C2%B7%20Full%20Stack&descSize=18&descAlignY=62&animation=fadeIn" alt="Driksha Thakur" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:4A2C0A,100:F2A93B&height=220&section=header&text=Still%20learning%20in%20the%20dark%2C%20already%20building%20the%20light.&fontSize=28&fontColor=F5E6C8&fontAlignY=38&desc=iOS%20Engineering%20%C2%B7%20Applied%20GenAI%20%C2%B7%20Full%20Stack&descSize=16&descAlignY=58&animation=fadeIn" alt="Still learning in the dark, already building the light" />
 
   <a href="https://drikshathakur.vercel.app">
     <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=F2A93B&center=true&vCenter=true&width=680&lines=Shipping+native+iOS+apps+%26+real-time+AI+systems;Published+on+the+Apple+App+Store+%C2%B7+Infosys+iOS+Intern;Engineering+LLM+evals%2C+RAG+%26+agentic+workflows;Night-owl+builder+%C2%B7+one+clean+commit+at+a+time" alt="Typing intro" />
