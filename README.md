@@ -5,10 +5,6 @@
 <h2 align="center">Driksha Thakur</h2>
 
 <p align="center">
-  <sub>Final-year CS @ Chitkara University · Shipped on the App Store · Open to SWE, iOS &amp; AI roles</sub>
-</p>
-
-<p align="center">
   <a href="https://drikshathakur.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4A2C0A?style=flat-square&logo=googlechrome&logoColor=F2A93B" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/driksha-thakur-487120300"><img src="https://img.shields.io/badge/LinkedIn-4A2C0A?style=flat-square&logo=linkedin&logoColor=F2A93B" alt="LinkedIn" /></a>
   <a href="mailto:driksha605@gmail.com"><img src="https://img.shields.io/badge/Email-4A2C0A?style=flat-square&logo=gmail&logoColor=F2A93B" alt="Email" /></a>
