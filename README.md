@@ -1,6 +1,5 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/fb092193-1b78-4e86-97d4-c670a62948f3" width="100%" alt="Full-Stack · iOS · AI Developer" />
-</p>
 
 <h2 align="center">Driksha Thakur</h2>
 
