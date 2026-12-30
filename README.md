@@ -1,15 +1,14 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/fb092193-1b78-4e86-97d4-c670a62948f3" width="100%" alt="Full-Stack · iOS · AI Developer" />
+</p>
 
-<h2 align="center">Driksha Thakur</h2>
+<h3 align="center">Driksha Thakur</h3>
 
 <p align="center">
   <a href="https://drikshathakur.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-4A2C0A?style=flat-square&logo=googlechrome&logoColor=F2A93B" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/driksha-thakur-487120300"><img src="https://img.shields.io/badge/LinkedIn-4A2C0A?style=flat-square&logo=linkedin&logoColor=F2A93B" alt="LinkedIn" /></a>
   <a href="mailto:driksha605@gmail.com"><img src="https://img.shields.io/badge/Email-4A2C0A?style=flat-square&logo=gmail&logoColor=F2A93B" alt="Email" /></a>
 </p>
-
----
 
 ### ✦ About Me
 
